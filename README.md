@@ -32,13 +32,13 @@ I build clean, practical software and continuously improve my Python skills.
 
 ## 📈 GitHub Analytics
 
-<div align="center">
-
-![BoostGoal720's GitHub stats](https://github-readme-stats.vercel.app/api?username=BoostGoal720&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=BoostGoal720&layout=compact&theme=tokyonight)
-
-</div>
+<p align="center">
+  <img src="./profile/top-langs.svg" alt="Top Languages"/>
+  <img
+    src="./profile/stats.svg"
+    alt="GitHub Statistics"
+  />
+</p>
 
 ## 📈 GitHub Statistics
 
