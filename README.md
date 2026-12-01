@@ -40,15 +40,6 @@ I build clean, practical software and continuously improve my Python skills.
   />
 </p>
 
-## 📈 GitHub Statistics
-
-<p align="center">
-  <img
-    src="./profile/stats-detailed.svg"
-    alt="Detailed GitHub Statistics"
-  />
-</p>
-
 ## 📚 What I'm Working On
 
 - Building Python applications and reusable modules
